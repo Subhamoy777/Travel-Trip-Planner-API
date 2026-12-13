@@ -1,5 +1,3 @@
-# Travel-Trip-Planner-API
-backend_project
 # Travel & Trip Planner API
 
 A RESTful backend service built with Node.js, Express, and MongoDB (Mongoose) following an MVC + service-layer architecture. It supports JWT authentication, role-based authorization (`admin` and `customer`), destination management with pagination/filtering/searching/sorting, personal trip and daily itinerary planning, Multer + Cloudinary image uploads, and live weather lookups via Open-Meteo.
